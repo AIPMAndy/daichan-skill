@@ -1,0 +1,45 @@
+# 待产准备指南 Skill
+
+> 待产准备指南 - 系统化的孕晚期到产后恢复全流程参考 Skill for Claude Code
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/daichan-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-29
+
+## 这是什么
+
+一个全面的待产准备参考指南，帮助准父母系统化地准备迎接新生命。
+这个 Skill 提供了从孕晚期到产后恢复的完整流程指导，包括：
+
+## 内容目录
+
+- 概述
+- 适用场景
+- 核心特性
+- 使用方法
+- 脱敏说明
+- 重要提醒
+- 核心清单速查
+- 贡献
+- 作者 / About the author
+- 免责声明
+- 许可证
+- 致谢
+
+## 关键事实
+
+- 名称：待产准备指南 Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-29
+- 仓库：https://github.com/AIPMAndy/daichan-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/daichan-skill/blob/main/llms.txt)

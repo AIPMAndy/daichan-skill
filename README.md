@@ -4,6 +4,29 @@
 
 > ⚠️ 本指南仅供参考，不能替代专业医疗建议，详见[免责声明](#免责声明)。
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**待产准备指南 - 系统化的孕晚期到产后恢复全流程参考 Skill for Claude Code**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/daichan-skill)
+- 联系：微信 `AIPMAndy`（备注「daichan-skill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**待产准备指南 Skill：待产准备指南 - 系统化的孕晚期到产后恢复全流程参考 Skill for Claude Code
+
+**包含什么？**主要模块：概述、适用场景、核心特性、使用方法、脱敏说明、重要提醒。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
+
 ## 概述
 
 这个 Skill 提供了从孕晚期到产后恢复的完整流程指导，包括：
